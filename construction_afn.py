@@ -2,7 +2,10 @@ from collections import defaultdict
 
 from automata.fa.nfa import NFA
 
-from .analyseur_expression_reguliere import AnalyseurExpressionReguliere
+if __package__:
+    from .analyseur_expression_reguliere import AnalyseurExpressionReguliere
+else:
+    from analyseur_expression_reguliere import AnalyseurExpressionReguliere
 
 
 def construire_afn(expression: str) -> NFA:
