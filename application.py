@@ -1,16 +1,16 @@
 import streamlit as st
 from automata.base.exceptions import InvalidRegexError
 
-from modules.visualisation_automates import (
+from visualisation_automates import (
     creer_noms_etats,
     dessiner_afd_graphviz,
     dessiner_afn_graphviz,
 )
-from modules.determinisation_afd import determiniser
-from modules.minimisation_afd import minimiser_afd
-from modules.construction_afn import construire_afn
-from modules.analyseur_expression_reguliere import AnalyseurExpressionReguliere
-from modules.simulation_mot import simuler_mot
+from determinisation_afd import determiniser
+from minimisation_afd import minimiser_afd
+from construction_afn import construire_afn
+from analyseur_expression_reguliere import AnalyseurExpressionReguliere
+from simulation_mot import simuler_mot
 
 
 st.set_page_config(
